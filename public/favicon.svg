@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="RealEstateAI">
+  <rect width="64" height="64" rx="18" fill="#0F172A"/>
+  <path d="M16 31.5 32 19l16 12.5V48a2 2 0 0 1-2 2H18a2 2 0 0 1-2-2V31.5Z" fill="#10B981"/>
+  <path d="M19 30.5 32 20l13 10.5V46a2 2 0 0 1-2 2H21a2 2 0 0 1-2-2V30.5Z" fill="#EAFBF5"/>
+  <path d="M28 48V36h8v12" fill="#0F172A"/>
+  <path d="M26.5 28.5h11v3h-11z" fill="#10B981"/>
+  <circle cx="48" cy="16" r="4" fill="#10B981" opacity=".9"/>
+</svg>
