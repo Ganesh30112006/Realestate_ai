@@ -31,7 +31,7 @@ export const dashboardMetrics = [
   },
   {
     label: 'Estimated Market Value',
-    value: '$4.2M',
+    value: '₹42 L',
     trend: '+6.8% YOY growth',
   },
   {

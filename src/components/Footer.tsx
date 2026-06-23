@@ -15,7 +15,7 @@ const footerLinks = [
 ]
 
 const socialLinks = [
-  { icon: <LinkedInIcon />, href: 'https://www.linkedin.com' },
+  { icon: <LinkedInIcon />, href: 'https://www.linkedin.com/in/ganesh2006/' },
   { icon: <XIcon />, href: 'https://x.com' },
   { icon: <InstagramIcon />, href: 'https://www.instagram.com' },
   { icon: <FacebookIcon />, href: 'https://www.facebook.com' },
@@ -68,9 +68,9 @@ export default function Footer() {
               Contact
             </Typography>
             <Stack spacing={1.25} color="text.secondary">
-              <Typography variant="body2">hello@realestateai.com</Typography>
-              <Typography variant="body2">+1 (212) 555-0188</Typography>
-              <Typography variant="body2">New York, San Francisco, Austin</Typography>
+              <Typography variant="body2">chowdaryganesh659@gmail.com</Typography>
+              <Typography variant="body2">9666450197</Typography>
+              <Typography variant="body2">Vijayawada, Andhra Pradesh</Typography>
             </Stack>
           </Grid>
         </Grid>

@@ -128,11 +128,11 @@ export default function Contact() {
                     </Stack>
                     <Stack direction="row" spacing={1.25} alignItems="center">
                       <MailRoundedIcon fontSize="small" />
-                      <Typography variant="body2">hello@realestateai.com</Typography>
+                      <Typography variant="body2">chowdaryganesh659@gmail.com</Typography>
                     </Stack>
                     <Stack direction="row" spacing={1.25} alignItems="center">
                       <PhoneRoundedIcon fontSize="small" />
-                      <Typography variant="body2">+1 (212) 555-0188</Typography>
+                      <Typography variant="body2">9666450197</Typography>
                     </Stack>
                   </Stack>
 

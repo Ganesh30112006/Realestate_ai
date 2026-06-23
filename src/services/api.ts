@@ -9,11 +9,27 @@ export const apiClient = axios.create({
   },
 })
 
-const currencyFormatter = new Intl.NumberFormat('en-US', {
+const currencyFormatter = new Intl.NumberFormat('en-IN', {
   style: 'currency',
-  currency: 'USD',
+  currency: 'INR',
   maximumFractionDigits: 0,
 })
+
+const formatIndianPrice = (value: number) => {
+  const absoluteValue = Math.abs(value)
+
+  if (absoluteValue >= 10_000_000) {
+    const crores = value / 10_000_000
+    return `₹${crores.toFixed(crores % 1 === 0 ? 0 : 1).replace(/\.0$/, '')} Cr`
+  }
+
+  if (absoluteValue >= 100_000) {
+    const lakhs = value / 100_000
+    return `₹${lakhs.toFixed(lakhs % 1 === 0 ? 0 : 1).replace(/\.0$/, '')} L`
+  }
+
+  return currencyFormatter.format(value)
+}
 
 const clamp = (value: number, min: number, max: number) => Math.min(Math.max(value, min), max)
 
@@ -83,7 +99,7 @@ const buildMockAnalysisResult = (values: AnalysisFormValues): AnalysisResult => 
         : 'Hold pending deeper due diligence and seller clarification.'
 
   return {
-    estimatedValue: currencyFormatter.format(estimatedValue),
+    estimatedValue: formatIndianPrice(estimatedValue),
     healthScore,
     fraudRisk,
     growthPotential: `${growthPotential.toFixed(1)}%`,

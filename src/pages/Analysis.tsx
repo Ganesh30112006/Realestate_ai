@@ -29,7 +29,7 @@ import type { AnalysisFormValues, AnalysisResult } from '../types'
 const propertyTypes = ['Apartment', 'Villa', 'Townhouse', 'Commercial', 'Land'] as const
 
 const defaultValues: AnalysisFormValues = {
-  location: 'SoHo, New York, NY',
+  location: 'Hyderabad, India',
   propertyType: 'Apartment',
   area: '2200',
   bedrooms: '3',

@@ -4,8 +4,8 @@ export const featuredProperties: FeaturedProperty[] = [
   {
     id: 'soho-glass-residence',
     name: 'SoHo Glass Residence',
-    location: 'SoHo, New York, NY',
-    price: '$4.2M',
+    location: 'Hyderabad, India',
+    price: '₹42 L',
     healthScore: 94,
     appreciationScore: 18,
     beds: 4,
@@ -18,8 +18,8 @@ export const featuredProperties: FeaturedProperty[] = [
   {
     id: 'pacific-heights-villa',
     name: 'Pacific Heights Villa',
-    location: 'San Francisco, CA',
-    price: '$3.8M',
+    location: 'Bangalore, India',
+    price: '₹38 L',
     healthScore: 91,
     appreciationScore: 15,
     beds: 5,
@@ -32,8 +32,8 @@ export const featuredProperties: FeaturedProperty[] = [
   {
     id: 'austin-lakehouse',
     name: 'Austin Lakehouse',
-    location: 'Lake Austin, TX',
-    price: '$2.6M',
+    location: 'Vijayawada, India',
+    price: '₹26 L',
     healthScore: 89,
     appreciationScore: 21,
     beds: 4,
@@ -46,8 +46,8 @@ export const featuredProperties: FeaturedProperty[] = [
   {
     id: 'boston-modern-loft',
     name: 'Boston Modern Loft',
-    location: 'Seaport District, Boston, MA',
-    price: '$1.9M',
+    location: 'Vizag, India',
+    price: '₹19 L',
     healthScore: 87,
     appreciationScore: 13,
     beds: 3,
@@ -62,7 +62,7 @@ export const featuredProperties: FeaturedProperty[] = [
 export const recentAnalyses: AnalysisHistoryItem[] = [
   {
     property: 'SoHo Glass Residence',
-    location: 'New York, NY',
+    location: 'Hyderabad, India',
     date: 'Today',
     healthScore: 94,
     fraudRisk: 'Low',
@@ -70,7 +70,7 @@ export const recentAnalyses: AnalysisHistoryItem[] = [
   },
   {
     property: 'Pacific Heights Villa',
-    location: 'San Francisco, CA',
+    location: 'Bangalore, India',
     date: 'Yesterday',
     healthScore: 91,
     fraudRisk: 'Very low',
@@ -78,7 +78,7 @@ export const recentAnalyses: AnalysisHistoryItem[] = [
   },
   {
     property: 'Austin Lakehouse',
-    location: 'Austin, TX',
+    location: 'Vijayawada, India',
     date: '2 days ago',
     healthScore: 89,
     fraudRisk: 'Moderate',
@@ -86,7 +86,7 @@ export const recentAnalyses: AnalysisHistoryItem[] = [
   },
   {
     property: 'Boston Modern Loft',
-    location: 'Boston, MA',
+    location: 'Vizag, India',
     date: '3 days ago',
     healthScore: 87,
     fraudRisk: 'Low',
